@@ -11,7 +11,6 @@
   <main id="app" class="container py-4">
     <h1>Calculadora de Média</h1>
     <p>Informe duas notas de 0 a 10. Os dois campos são obrigatórios.</p>
-
     <form class="row g-3" @submit.prevent="calcular">
       <div class="col-12 col-md-6">
         <label for="nota1" class="form-label">Nota 1</label>
@@ -19,20 +18,18 @@
                min="0" max="10" step="any" required
                v-model.number="nota1" @input="limpar">
       </div>
-
       <div class="col-12 col-md-6">
         <label for="nota2" class="form-label">Nota 2</label>
         <input id="nota2" class="form-control" type="number"
                min="0" max="10" step="any" required
                v-model.number="nota2" @input="limpar">
       </div>
-
       <div class="col-12">
         <button type="submit" class="btn btn-primary">Calcular</button>
       </div>
     </form>
-
     <p class="mt-3" role="status">{{ resultado }}</p>
+    <footer> Feito por Luiz</footer>
   </main>
 
   <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
