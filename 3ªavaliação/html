@@ -115,7 +115,7 @@
 </main>
 
 <footer>
-<p>Luiz Fernando Cardoso Timo · Desenvolvimento de Interface · CEUB · <span id="ano"></span></p>
+<p>Luiz Fernando Cardoso Timo · Desenvolvimento de Interface · CEUB <span id="ano"></span></p>
 </footer>
 
 <script src="script.js"></script>
