@@ -154,7 +154,52 @@ a:focus {
   outline: 3px solid #14213d;
   outline-offset: 2px;
 }
-/* APAGUE DAQUI PARA BAIXO SE QUISER TIRAR */
+
+section {
+  scroll-margin-top: 55px;
+}
+
+.menu {
+  background-color: #14213d;
+  position: sticky;
+  top: 0;
+}
+
+.menu nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 14px 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  color: #c5d3e8;
+}
+
+.menu a:focus {
+  outline-color: white;
+}
+
+#botao-topo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 16px;
+  background-color: #14213d;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  display: none;
+}
+
 @media (max-width: 700px) {
   .duas-colunas {
     flex-direction: column;
