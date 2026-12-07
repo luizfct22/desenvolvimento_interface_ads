@@ -20,28 +20,14 @@ body {
   padding: 50px 0;
 }
 
-.clara {
-  background-color: #e3eaf4;
-}
-
-.azul {
-  background-color: #1d3557;
-  color: white;
-}
-
 .topo {
-  background-color: #14213d;
-  color: white;
   padding: 70px 0;
-}
-
-.contato {
-  background-color: #c5d3e8;
 }
 
 h1 {
   margin-top: 0;
   font-size: 38px;
+  color: #14213d;
 }
 
 h2 {
@@ -50,22 +36,9 @@ h2 {
   color: #14213d;
 }
 
-h2::after {
-  content: "";
-  display: block;
-  width: 50px;
-  height: 4px;
-  margin-top: 6px;
-  background-color: #fca311;
-}
-
-.azul h2 {
-  color: white;
-}
-
 .subtitulo {
   font-size: 18px;
-  color: #fca311;
+  color: #1d3557;
   font-weight: bold;
 }
 
@@ -88,7 +61,6 @@ h2::after {
   padding: 20px;
   margin: 0;
   background-color: white;
-  border-left: 5px solid #fca311;
   border-radius: 5px;
 }
 
@@ -109,14 +81,14 @@ h2::after {
 
 .grupo {
   flex: 1 1 250px;
-  background-color: #14213d;
+  background-color: white;
   padding: 20px;
   border-radius: 8px;
 }
 
 .grupo h3 {
   margin-top: 0;
-  color: #fca311;
+  color: #14213d;
 }
 
 .grupo ul {
@@ -137,7 +109,6 @@ h2::after {
 .card {
   flex: 1 1 400px;
   background-color: white;
-  border-top: 5px solid #1d3557;
   border-radius: 8px;
   padding: 18px;
 }
@@ -169,10 +140,10 @@ h2::after {
 }
 
 footer {
-  background-color: #0b1220;
-  color: white;
+  color: #14213d;
   text-align: center;
   padding: 18px 10px;
+  border-top: 1px solid #c5d3e8;
 }
 
 footer p {
@@ -180,28 +151,6 @@ footer p {
 }
 
 a:focus {
-  outline: 3px solid #fca311;
+  outline: 3px solid #14213d;
   outline-offset: 2px;
-}
-
-@media (max-width: 700px) {
-  .duas-colunas {
-    flex-direction: column;
-  }
-
-  h1 {
-    font-size: 28px;
-  }
-
-  .topo {
-    padding: 45px 0;
-  }
-
-  .faixa {
-    padding: 35px 0;
-  }
-
-  .card {
-    flex-basis: 100%;
-  }
 }
