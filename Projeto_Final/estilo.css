@@ -199,25 +199,3 @@ section {
   cursor: pointer;
   display: none;
 }
-
-@media (max-width: 700px) {
-  .duas-colunas {
-    flex-direction: column;
-  }
-
-  h1 {
-    font-size: 28px;
-  }
-
-  .topo {
-    padding: 45px 0;
-  }
-
-  .faixa {
-    padding: 35px 0;
-  }
-
-  .card {
-    flex-basis: 100%;
-  }
-}
