@@ -19,3 +19,6 @@ Site de portfólio pessoal com informações sobre mim e projetos feitos na disc
 **CSS**
 
 **JavaScript**
+
+## Link da apresentação:
+https://youtu.be/hxxUVDdmfMQ?si=AZqvAeDWNe4J1RxH
