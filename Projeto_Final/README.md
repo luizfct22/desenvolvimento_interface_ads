@@ -6,9 +6,9 @@ Site de portfólio pessoal com informações sobre mim e projetos feitos na disc
 
 ## Arquivos
 
-- `index.html` – estrutura da página
-- `estilo.css` – visual da página
-- `script.js` – interatividade
+- index.html – estrutura da página
+- estilo.css – visual da página
+- script.js – interatividade
 
 ## Design
 
